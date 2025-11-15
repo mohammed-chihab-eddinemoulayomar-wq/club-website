@@ -32,7 +32,7 @@
         }
         form > h2
         {
-          font-size: 40px;
+          font-size: 20px;
         }
        form:hover{
         transform: translateY(-7px) ;
@@ -40,7 +40,7 @@
         label {
             color: aqua;
             text-shadow:-1px 1px 1px #cf48f4;
-            font-size: 30px;
+            font-size: 20px;
             display: block;
             margin-bottom: 5px;
             text-align:  center;
@@ -102,7 +102,7 @@
             text-shadow: -1px 1px 1px #ed4cf0;
             align-items: center;
             gap: 10px;
-            font-size:  29px;
+            font-size:  20px;
         }    
         .nav-item:hover {
             background-color: rgba(0, 0, 0, 0.10);
